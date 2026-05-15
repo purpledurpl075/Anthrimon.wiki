@@ -21,6 +21,7 @@ Complete reference for installation, configuration, operation, and extension of 
 13. [API Reference](#api-reference)
 14. [Troubleshooting](#troubleshooting)
 15. [Data Retention](#data-retention)
+16. [Media](#media)
 
 ---
 
@@ -623,3 +624,13 @@ If writing custom queries: never alias a column with the same name as the origin
 | Config backups (PostgreSQL) | ~100 KB/backup | negligible |
 
 VictoriaMetrics compresses aggressively — real usage is typically 30–50% lower.
+
+## Media
+
+<img width="2554" height="1303" alt="a4" src="https://github.com/user-attachments/assets/32711003-dc57-4f34-bfac-c9c929ae4803" />
+<img width="2274" height="1297" alt="a2" src="https://github.com/user-attachments/assets/7e5b331e-880f-4a92-b959-3ed839b3f9a4" />
+<img width="2536" height="1294" alt="a1" src="https://github.com/user-attachments/assets/5e5bb9e7-3ce4-4724-bd35-4cb1be5e49c4" />
+<img width="2553" height="1300" alt="a7" src="https://github.com/user-attachments/assets/68de9a97-1a2e-4cb3-b8ed-0fe2820e958e" />
+<img width="2540" height="1299" alt="a6" src="https://github.com/user-attachments/assets/8915293a-bb42-488b-9d0f-9ece5424958f" />
+<img width="2530" height="1302" alt="a5" src="https://github.com/user-attachments/assets/872a551c-7090-4cda-bc7e-7a048e23293b" />
+<img width="2550" height="1300" alt="a3" src="https://github.com/user-attachments/assets/40c44dd3-77b1-420a-975f-86b50a88b423" />
